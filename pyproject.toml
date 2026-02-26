@@ -1,0 +1,17 @@
+[project]
+name = "adk-tool-confirmation"
+version = "0.1.0"
+description = "Learning ADK Tool Confirmation — Boolean and Advanced"
+requires-python = ">=3.11"
+dependencies = [
+    "google-adk>=1.14.0",
+    "litellm",
+    "python-dotenv",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/adk_tool_confirmaion"]
